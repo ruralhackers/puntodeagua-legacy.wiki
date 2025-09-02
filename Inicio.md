@@ -3,6 +3,8 @@
 <img width="264" height="508" alt="image" src="https://github.com/user-attachments/assets/5f1e293b-4cee-4b0c-99ac-27ac9747da78" />
 
 # YCUQ (Yo Como Usuaria Quiero) realizar un NUEVO REGISTRO que me permita introducir la información de una actividad sin necesidad de crear un recordatorio en la agenda. 
+## DESCRIPCIÓN
+## ACEPTACIÓN
 
 Ej. lectura de un contador que implica introducir información de la persona, fecha de lectura, )Disponer de un elemento que permita iniciar un nuevo registro. Cuando se inicie este flujo:
 1. Se preguntara a la usuaria por el tipo de registro que desea realizar entre los existentes:
@@ -16,6 +18,9 @@ NOTA: Se ha valorado si diferenciar entre Incidencia y el resto de actividades, 
 2. Tras seleccionar el tipo se recuperará la ficha (template de información asociada al tipo de registro seleccionado).
 
 # YCUQ disponer de una guia/agenda de las actividades que hay que realizar en el sistema de gestión del agua
+## DESCRIPCIÓN
+## ACEPTACIÓN
 
 # YCUQ 
-
+## DESCRIPCIÓN
+## ACEPTACIÓN
