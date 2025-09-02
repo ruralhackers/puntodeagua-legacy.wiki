@@ -11,9 +11,12 @@ Se ha considerado que toda persona debería tener un email con el que poder gara
 * Si el resultado es un error del sistema se debe controlar y mostrar un mensaje de error personalizado.
 
 # Yo como persona que accede al sistema necesito poder recuperar mi contraseña (WISH)
-Recibir un correo con un enlace para introducir la nueva contraseña.
 ## DESCRIPCIÓN
+Debería poder introducir mi dirección de correo electrónico para poder recibir un correo con un enlace a una página en la que pueda introducir la nueva contraseña de acceso.
 ## ACEPTACIÓN
+- Si el resultado es exitoso (la dirección de correo existe) se debe enviar el mensaje para inciar el flujo y mostra run mensaje "Se ha enviado un mensaje a la dirección de correo indicada para que pueda actualizar su contraseña"
+- Si el resultado es fallido (la dirección de correo no existe) no se hace nada y se muestra un mensaje "Si la dirección de correo electrónico facilitada está registrada se enviará un correo para que pueda actualizar su contraseña"
+* Si el resultado es un error del sistema se debe controlar y mostrar un mensaje de error personalizado.
 
 # Yo como persona que accede al sistema debo tener limitado el acceso a las funcionalidades atendiendo a mi perfil (REQUERIDO)
 ## DESCRIPCIÓN
