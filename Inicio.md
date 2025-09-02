@@ -1,6 +1,6 @@
 [[Home]] > [[Inicio]]
 
-<img width="264" height="508" alt="image" src="https://github.com/user-attachments/assets/5f1e293b-4cee-4b0c-99ac-27ac9747da78" />
+<img width="274" height="515" alt="image" src="https://github.com/user-attachments/assets/c4cd1e3c-3b66-42ce-8591-5f2de28f6624" />
 
 # Yo como persona autorizada quiero realizar un NUEVO REGISTRO que me permita introducir la información de una actividad sin necesidad de crear un recordatorio en la agenda. 
 ## DESCRIPCIÓN
