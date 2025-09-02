@@ -12,8 +12,12 @@ Se ha considerado que toda persona debería tener un email con el que poder gara
 
 # Yo como persona que accede al sistema necesito poder recuperar mi contraseña (WISH)
 Recibir un correo con un enlace para introducir la nueva contraseña.
+## DESCRIPCIÓN
+## ACEPTACIÓN
 
 # Yo como persona que accede al sistema debo tener limitado el acceso a las funcionalidades atendiendo a mi perfil (REQUERIDO)
+## DESCRIPCIÓN
+## ACEPTACIÓN
 - **superadministradora**: Perona administradora de tenants
 - **administradora**: Persona administradora de una Comunidad de agua
 - **gestora**: Persona autorizada a realizar determinados registros o actividades.
