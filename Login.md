@@ -3,7 +3,12 @@
 <img width="264" height="508" alt="image" src="https://github.com/user-attachments/assets/865acf3f-2eaa-41b9-b83c-451866f40de6" />
 
 # Yo como persona que accede al sistema necesito identificarme en la aplicación mediante email y contraseña (REQUERIDO)
+## DESCRIPCIÓN
 Se ha considerado que toda persona debería tener un email con el que poder garantizar el acceso.
+## ACEPTACIÓN
+* Si el resultado es exitoso (usuario y contraseña correctos) debe mostrar la página de inicio
+* Si el resultado es fallido (usuario y/o contraseña incorrectos) debe mostrar un mensaje de que los datos introducidos no son correctos sin detallar si el fallo está en el usuario o en la contraseña.
+* Si el resultado es un error del sistema se debe controlar y mostrar un mensaje de error personalizado.
 
 # Yo como persona que accede al sistema necesito poder recuperar mi contraseña (WISH)
 Recibir un correo con un enlace para introducir la nueva contraseña.
