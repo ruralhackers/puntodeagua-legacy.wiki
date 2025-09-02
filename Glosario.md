@@ -14,9 +14,13 @@ El propósito de esta página es identificar los términos empleados en los dife
 - **Cuota de agua**: Es una medida del "derecho" de agua por persona y día. Estaba fijada en 200 litros por persona al día, pero ha sido reducida en la actualidad a 180 litros por persona y día. 
 - **Manantial**: Puntos de captación de agua para el sistema que desembocan en la instalación del depósito.
 - **Pozo de barrena o pozo**: Punto de captación de agua para el sistema que desemboca en la instalación del depósito. Se emplean en periodos de escasez de agua como alternativa a los manantiales secos.
-- **Bypass**:
+- **Bypass**: Elemento que se emplea en las instalación para cambiar el origen del agua que se va a utilizar, entre la de la red o la del pozo particular de una persona.
 - **Arqueta**: Arqueta construida en la red de distribución 
 - **Anceu**: En el contexto de lecturas de Ph, Cloro y Turbidez, hace referencia a las mediciones que se realizan en el depósito.
 - **Os Casas**: En el contexto de lecturas de Ph, Cloro y Turbidez, hace referencia a una de las zonas de distribución en las que se hacen las mediciones.
 - **Ramís**: En el contexto de lecturas de Ph, Cloro y Turbidez, hace referencia a una de las zonas de distribución en las que se hacen las mediciones. (es en la que está el Coliving).
 - **Libro de registro**: Libro físico que se almacena en la instalación del depósito para que sea consultable en las inspecciones, recoge tanto los registros de las mediciones como las incidencias calendarizadas por fecha.
+- **Incidencia**: Actividad específica que requiere el registro de una ficha/datos determinados e implica un control de creación y de cierre así como de la solución empleada. 
+- **Tarea**: Actividad que es necesario realizar con una fecha límite que surge de manera emergente o expontánea. Ej. Instalar módulo cloro, vallar manantiales…
+- **Recordatorio**: Representación temporal para recordar realizar un registro asociado a una plantilla que tienen una recurrencia o temporalidad. Recordatorios son los pendientes del día actual y futuros.
+- **Recordatorios pasados**: Son los pendientes anteriores al día actual. Los recordatorios (pasados o futuros) se pueden crear con múltiples plantillas.
