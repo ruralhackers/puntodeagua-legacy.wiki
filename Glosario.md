@@ -11,7 +11,8 @@ El propósito de esta página es identificar los términos empleados en los dife
 - **Microcom**: Fabricante de los sistemas instalados en el depósito, la solución Juno parece compatible con la instalación actual para exteneder la capacidad de controlar el cloro (habría que ver si más parámetreos) https://www.microcom360.com/wp-content/uploads/juno-mp-es-v1.3-microcom.pdf
 - **Persona censada**: Propietaria de una vivienda que no reside en la aldea. Es necesario identificar para cada contador/punto de agua el numero de personas censadas y/o el número de personas flotantes.
 - **Persona flotante**: Propietaria de una vivienda que no está censada en la aldea. Es necesario identificar para cada contador/punto de agua el numero de personas censadas y/o el número de personas flotantes. Tienen los mismos derechos que las Personas censadas.
-- **Cuota de agua**: Es una medida del "derecho" de agua por persona y día. Estaba fijada en 200 litros por persona al día, pero ha sido reducida en la actualidad a 180 litros por persona y día. 
+- **Cuota de agua permitida**: Es una medida del "derecho" de agua por persona y día. Estaba fijada en 200 litros por persona al día, pero ha sido reducida en la actualidad a 180 litros por persona y día. 
+- **Cuota de agua**: Es el importe anual que se paga por el servicio de agua doméstica. En la actualidad fijado por acuerdo en 85€.
 - **Manantial**: Puntos de captación de agua para el sistema que desembocan en la instalación del depósito.
 - **Pozo de barrena o pozo**: Punto de captación de agua para el sistema que desemboca en la instalación del depósito. Se emplean en periodos de escasez de agua como alternativa a los manantiales secos.
 - **Bypass**: Elemento que se emplea en las instalación para cambiar el origen del agua que se va a utilizar, entre la de la red o la del pozo particular de una persona.
