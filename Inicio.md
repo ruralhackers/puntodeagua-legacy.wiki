@@ -20,9 +20,17 @@ Ej. lectura de un contador que implica introducir información de la persona, fe
 NOTA: Se ha valorado si diferenciar entre Incidencia y el resto de actividades, pero se ha decidido dejarlo unificado.
 2. Tras seleccionar el tipo se recuperará la ficha (template de información asociada al tipo de registro seleccionado).
 
-# Yo como persona autorizada disponer de una guia/agenda de las actividades que hay que realizar en el sistema de gestión del agua.
+# Yo como persona autorizada quiero disponer de una "agenda" de las actividades que hay que realizar en el sistema de gestión del agua mediante recordatorios programados.
 ## DESCRIPCIÓN
-Dependiendo del tipo de actividad a la que esté autorizada la guia me mostrará más o menos 
+Habrá un componente de tipo agenda que permita reducir la carga de información en pantalla:
+* Si existen INCIDENCIAS muestre un componente plegado que contenga las incidencias abiertas. Si no hay ninguna incidencia no se muestra el elemento.
+* Si existen TAREAS muestre un componente plegado que contenga las tareas abiertas. Ej. Se crea una tarea con o sin fecha de vencimiento que no se ha terminado como vallar los manantiales o instalar un sensor de cloro. Si no hay ninguna tarea no se muestra el elemento.
+* Si existen RECORDATORIOS vencidos contenga estos recordatorios que no se hayan descartado o completado. Ej. había programado par ayer una analítica en el depósito pero la persona estaba enferma y no pudo realizar el registro. Si no hay ningún recordatorio vencido no se muestra el elemento.
+
+
+NOTA: Considerar que dependiendo del tipo de actividad a la que esté autorizada la guia me mostrará más o menos 
+NOTA: Considerar si se dispondrá de un CRUD de gestión de los recordatorios y se darán de alta directamente en BBDD en esta fase.
+
 ## ACEPTACIÓN
 - Si el resultado es exitoso 
 - Si el resultado es fallido
