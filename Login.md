@@ -17,9 +17,13 @@ Recibir un correo con un enlace para introducir la nueva contraseña.
 
 # Yo como persona que accede al sistema debo tener limitado el acceso a las funcionalidades atendiendo a mi perfil (REQUERIDO)
 ## DESCRIPCIÓN
-## ACEPTACIÓN
 - **superadministradora**: Perona administradora de tenants
 - **administradora**: Persona administradora de una Comunidad de agua
 - **gestora**: Persona autorizada a realizar determinados registros o actividades.
 - **usuaria**: Persona que pertenece a la Comunidad de agua y que potencialmente en el futuro podría tener acceso a sus datos o a registrar su información (ej. lectura de contadores)
 - **inspectora**: Persona externa que requiere consultar información del sistema ej. Libro de registro del depósito (ver Glosario).
+
+NOTA: Está pendiente definir por cada rol a que features tendrá acceso y a que tiempo de operación lectura/edición/borrado. Debería al menos cuburse el rol de admninistradora y gestora, pudiendo diferenciars esta entre la operación de registro de lectura de contadores o registro de incidencias.
+
+## ACEPTACIÓN
+TBD
