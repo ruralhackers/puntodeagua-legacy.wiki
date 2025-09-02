@@ -29,3 +29,4 @@ El propósito de esta página es identificar los términos empleados en los dife
 - **Recordatorios pasados**: Son los pendientes anteriores al día actual. Los recordatorios (pasados o futuros) se pueden crear con múltiples plantillas.
 - **Registro**: Cumplimentación de una ficha asociada a un tipo de Actividad. 
 - **Ficha**: Plantilla con los datos a cumplimentar necesarios para un tipo de actividad. Ej. Mantenimiento, Analítica de agua, Incidencia, Lectura de contador...
+- **Registro**: Cuando se hace referencia a la actividad de registro es rellenar la información que requiere una actividad determinada,
