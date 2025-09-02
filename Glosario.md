@@ -1,7 +1,8 @@
 El propósito de esta página es identificar los términos empleados en los diferentes dominios de información y en el contexto del proyecto tal cual son percibidos por las personas usuarias.
 
+-**Libro de Petete o Libro gordo de Petete**: Nombre coloquial que se da a al libro/guía denominado "Protocolo AC Anceu" donde aparece toda la información relacionada con el sistema detallada. Ej. Aparecen fichas con la información que es necesario registrar por cada actividad, o las tablas de recurrencia/periodicidad de las actuaciones recurrentes como mantenimientos, limpiezas o mediciones.
 - **Agua**: En el contexto del sistema de gestión de aguas es agua de uso doméstico (no puede usarse para riego u otros propósitos).
-- **Concello**: Ayuntamiento, habitualmente del que depende una ua Comunidad de usuarios de agua.
+- **Concello**: Ayuntamiento, habitualmente del que depende una Comunidad de usuarios de agua.
 - **Aguas de Galicia**:Aguas de Galicia es una entidad de la Xunta de Galicia (la administración autonómica de Galicia) encargada de la gestión de la Administración Hidráulica, la planificación y el control de los recursos hídricos, y la construcción y explotación de obras hidráulicas en Galicia https://augasdegalicia.xunta.gal/
 - **Coxapo**: Asociación intemediaria entre las comunidades de usuarios de aguas de aguas y las organizaciones/instituciones (ej. Aguas de Galicia) Se encarga de presentar la documentación aportada por las Comunidades como si fuese una gestoría. https://web.coxapo.com/
 - **Depósito**: Se emplea de dos maneras, en referencia al edificio/instalación/ubicación a la que llega el agua de los manantiales, y también al elemento/tanque de la instalación que almacena el agua.
@@ -11,3 +12,11 @@ El propósito de esta página es identificar los términos empleados en los dife
 - **Persona censada**: Propietaria de una vivienda que no reside en la aldea. Es necesario identificar para cada contador/punto de agua el numero de personas censadas y/o el número de personas flotantes.
 - **Persona flotante**: Propietaria de una vivienda que no está censada en la aldea. Es necesario identificar para cada contador/punto de agua el numero de personas censadas y/o el número de personas flotantes. Tienen los mismos derechos que las Personas censadas.
 - **Cuota de agua**: Es una medida del "derecho" de agua por persona y día. Estaba fijada en 200 litros por persona al día, pero ha sido reducida en la actualidad a 180 litros por persona y día. 
+- **Manantial**: Puntos de captación de agua para el sistema que desembocan en la instalación del depósito.
+- **Pozo de barrena o pozo**: Punto de captación de agua para el sistema que desemboca en la instalación del depósito. Se emplean en periodos de escasez de agua como alternativa a los manantiales secos.
+- **Bypass**:
+- **Arqueta**: Arqueta construida en la red de distribución 
+- **Anceu**: En el contexto de lecturas de Ph, Cloro y Turbidez, hace referencia a las mediciones que se realizan en el depósito.
+- **Os Casas**: En el contexto de lecturas de Ph, Cloro y Turbidez, hace referencia a una de las zonas de distribución en las que se hacen las mediciones.
+- **Ramís**: En el contexto de lecturas de Ph, Cloro y Turbidez, hace referencia a una de las zonas de distribución en las que se hacen las mediciones. (es en la que está el Coliving).
+- **Libro de registro**: Libro físico que se almacena en la instalación del depósito para que sea consultable en las inspecciones, recoge tanto los registros de las mediciones como las incidencias calendarizadas por fecha.
