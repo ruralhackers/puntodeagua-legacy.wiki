@@ -2,8 +2,7 @@
 
 <img width="264" height="508" alt="image" src="https://github.com/user-attachments/assets/5f1e293b-4cee-4b0c-99ac-27ac9747da78" />
 
-# YCUQ (Yo Como Usuaria Quiero) realizar un registro sin necesidad de un recordatorio en la agenda.
-Disponer de un elemento que permita iniciar un nuevo registro. Cuando se inicie este flujo:
+# YCUQ (Yo Como Usuaria Quiero) realizar un NUEVO REGISTRO que me permita introducir la información de una actividad sin necesidad de crear un recordatorio en la agenda. Ej. lectura de un contador implica persona, fecha de lectura, )Disponer de un elemento que permita iniciar un nuevo registro. Cuando se inicie este flujo:
 1. Se preguntara a la usuaria por el tipo de registro que desea realizar entre los existentes:
 > * Incidencia
 > * Analítica
