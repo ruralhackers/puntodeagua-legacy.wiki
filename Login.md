@@ -10,7 +10,7 @@ Recibir un correo con un enlace para introducir la nueva contraseña.
 
 # Yo como persona que accede al sistema debo tener limitado el acceso a las funcionalidades atendiendo a mi perfil (REQUERIDO)
 - **superadministradora**: Perona administradora de tenants
-- **adminintradora**: Perona administradora de una Comunidad de agua
-- **gestora**: Perona autorizada a realizar determinados registros o actividades.
+- **administradora**: Persona administradora de una Comunidad de agua
+- **gestora**: Persona autorizada a realizar determinados registros o actividades.
 - **usuaria**: Persona que pertenece a la Comunidad de agua y que potencialmente en el futuro podría tener acceso a sus datos o a registrar su información (ej. lectura de contadores)
 - **inspectora**: Persona externa que requiere consultar información del sistema ej. Libro de registro del depósito (ver Glosario).
