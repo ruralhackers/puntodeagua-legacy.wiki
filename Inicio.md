@@ -12,9 +12,9 @@ Ej. lectura de un contador que implica introducir información de la persona, fe
 > * Mantenimiento
 > * Limpieza
 ## ACEPTACIÓN
-Si el resultado es exitoso (autorizada) debe mostrar el "botón" que permita iniciar el flujo de selección del tipo de registro.
-Si el resultado es fallido (no autorizada) no se mostrará el "botón" NUEVO REGISTRO.
-Si el resultado es un error del sistema se debe controlar y mostrar un mensaje de error personalizado.
+- Si el resultado es exitoso (autorizada) debe mostrar el "botón" que permita iniciar el flujo de selección del tipo de registro.
+- Si el resultado es fallido (no autorizada) no se mostrará el "botón" NUEVO REGISTRO.
+- Si el resultado es un error del sistema se debe controlar y mostrar un mensaje de error personalizado.
 
 
 NOTA: Se ha valorado si diferenciar entre Incidencia y el resto de actividades, pero se ha decidido dejarlo unificado.
@@ -24,7 +24,13 @@ NOTA: Se ha valorado si diferenciar entre Incidencia y el resto de actividades, 
 ## DESCRIPCIÓN
 Dependiendo del tipo de actividad a la que esté autorizada la guia me mostrará más o menos 
 ## ACEPTACIÓN
+- Si el resultado es exitoso 
+- Si el resultado es fallido
+- Si el resultado es un error
 
 # YCUQ 
 ## DESCRIPCIÓN
 ## ACEPTACIÓN
+- Si el resultado es exitoso 
+- Si el resultado es fallido
+- Si el resultado es un error
