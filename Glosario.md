@@ -1,3 +1,5 @@
+El propósito de esta página es identificar los términos empleados en los diferentes dominios de información y en el contexto del proyecto tal cual son percibidos por las personas usuarias.
+
 - **Agua**: En el contexto del sistema de gestión de aguas es agua de uso doméstico (no puede usarse para riego u otros propósitos).
 - **Concello**: Ayuntamiento, habitualmente del que depende una ua Comunidad de usuarios de agua.
 - **Aguas de Galicia**:Aguas de Galicia es una entidad de la Xunta de Galicia (la administración autonómica de Galicia) encargada de la gestión de la Administración Hidráulica, la planificación y el control de los recursos hídricos, y la construcción y explotación de obras hidráulicas en Galicia https://augasdegalicia.xunta.gal/
