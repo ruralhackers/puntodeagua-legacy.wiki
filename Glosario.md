@@ -1,3 +1,5 @@
+[[Home]] > [[Glosario]]
+
 El propósito de esta página es identificar los términos empleados en los diferentes dominios de información y en el contexto del proyecto tal cual son percibidos por las personas usuarias.
 
 -**Libro de Petete o Libro gordo de Petete**: Nombre coloquial que se da a al libro/guía denominado "Protocolo AC Anceu" donde aparece toda la información relacionada con el sistema detallada. Ej. Aparecen fichas con la información que es necesario registrar por cada actividad, o las tablas de recurrencia/periodicidad de las actuaciones recurrentes como mantenimientos, limpiezas o mediciones.
