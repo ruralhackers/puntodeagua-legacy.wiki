@@ -1,5 +1,5 @@
 Welcome to the puntodeagua wiki!
 - [[Glosario]]
 - [[Login]]
-- [[Home]]
+- [[Inicio]]
 - [[Menu]]
