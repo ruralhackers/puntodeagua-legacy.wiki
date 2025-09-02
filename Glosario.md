@@ -1,1 +1,8 @@
-Pardiñeiro
+- **Agua**: En el contexto del sistema de gestión de aguas es agua de uso doméstico (no puede usarse para riego u otros propósitos).
+- **Concello**: Ayuntamiento, habitualmente del que depende una ua Comunidad de usuarios de agua.
+- **Aguas de Galicia**:Aguas de Galicia es una entidad de la Xunta de Galicia (la administración autonómica de Galicia) encargada de la gestión de la Administración Hidráulica, la planificación y el control de los recursos hídricos, y la construcción y explotación de obras hidráulicas en Galicia https://augasdegalicia.xunta.gal/
+- **Coxapo**: Asociación intemediaria entre las comunidades de usuarios de aguas de aguas y las organizaciones/instituciones (ej. Aguas de Galicia) Se encarga de presentar la documentación aportada por las Comunidades como si fuese una gestoría. https://web.coxapo.com/
+- **Depósito**: Se emplea de dos maneras, en referencia al edificio/instalación/ubicación a la que llega el agua de los manantiales, y también al elemento/tanque de la instalación que almacena el agua.
+- **Pardiñeiro**: En el contexto de ubicaciones para los contadores, se trata de una edificación o construcción en ruinas. No es posible dar de alta puntos de agua para un pardiñeiro ni para una finca al no poder realizarse uso doméstico. Solo pueden ponerse contadores en ubicacionbes con cédula de habitabilidad o proyecto aprobado de construcción.
+- **App ZeusMobile**: Aplicación que permite monitorizar el estado de instalación del depósito, estado de las bombas, etc. https://play.google.com/store/apps/details?id=com.microcom.zeusweb&hl=es
+- **Microcom**: Fabricante de los sistemas instalados en el depósito, la solución Juno parece compatible con la instalación actual para exteneder la capacidad de controlar el cloro (habría que ver si más parámetreos) https://www.microcom360.com/wp-content/uploads/juno-mp-es-v1.3-microcom.pdf
