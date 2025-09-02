@@ -1,4 +1,6 @@
 [[Home]] > [[Login]]
+<img width="264" height="508" alt="image" src="https://github.com/user-attachments/assets/35652963-41a7-42f3-bcc3-1b024444fdeb" />
+
 # Yo como persona usuaria necesito identificarme en la aplicación mediante email y contraseña (REQUERIDO)
 Se ha considerado que toda persona debería tener un email con el que poder garantizar el acceso.
 
