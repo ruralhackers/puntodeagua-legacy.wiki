@@ -26,4 +26,6 @@ Recibir un correo con un enlace para introducir la nueva contraseña.
 NOTA: Está pendiente definir por cada rol a que features tendrá acceso y a que tiempo de operación lectura/edición/borrado. Debería al menos cuburse el rol de admninistradora y gestora, pudiendo diferenciars esta entre la operación de registro de lectura de contadores o registro de incidencias.
 
 ## ACEPTACIÓN
-TBD
+- Si el resultado es exitoso (estoy dada de alta y tengo permisos configurados) se muestras aquellas funcionalidades a las que tengo acceso.
+- Si el resultado es fallido (estoy dada de alta pero no tengo permisos) no se muestran funcionalidades y se muestra un mensaje que indicando que no "hay funcionalidades diopsonibles para usarse".
+* Si el resultado es un error del sistema se debe controlar y mostrar un mensaje de error personalizado.
