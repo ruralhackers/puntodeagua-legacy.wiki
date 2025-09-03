@@ -1,5 +1,8 @@
 [[Home]] > [[Login]]
 
+# Yo como persona que quiere/puede ser elegible de acceder al sistema quiero saber como puedo obtener mi usuario
+**A DESARROLLAR**, puede ser simplemente "Pedírselo a la junta", "Llama a Rosabel"...
+
 <img width="264" height="508" alt="image" src="https://github.com/user-attachments/assets/865acf3f-2eaa-41b9-b83c-451866f40de6" />
 
 # Yo como persona que accede al sistema necesito identificarme en la aplicación mediante email y contraseña (REQUERIDO)
