@@ -12,7 +12,7 @@ Welcome to the puntodeagua wiki!
   - [[Inicio#Yo como persona autorizada quiero disponer de una "agenda" de las actividades que hay que realizar en el sistema de gestión del agua mediante recordatorios programados.]]
   - [[Inicio#Yo como persona autorizada quiero registrar una Incidencia/Analítica/Mantenimiento/Limpieza desde el recordatorio del calendario.]]
   - [[Inicio#Yo como persona autorizada quiero registrar una Lectura de contador desde el recordatorio del calendario.]]
-  - [[]Inicio#Yo como persona autorizada quiero acceder a un menu que me permita realizar navegar a otras funcionalidades.]
+  - [[Inicio#Yo como persona autorizada quiero acceder a un menu que me permita realizar navegar a otras funcionalidades.]]
 - [[Menu]]
   - [[Contadores]]
       - [[Contadores#Como usuaria autorizada quiero acceder al listado de contadores/puntos de agua para ver los que hay creados]]
