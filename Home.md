@@ -3,7 +3,7 @@ Welcome to the puntodeagua wiki!
 - [[Glosario]]
 - [[Login]]
   - [[Login#Yo como persona que quiere/puede ser elegible de acceder al sistema quiero saber como puedo obtener mi usuario]]
-  - [[Login#]]
+  - [[Login#Yo como persona que puede acceder al sistema necesito saber como llego/obtengo a la aplicación]]
   - [[Login#]]
   - [[Login#]]
   - [[Login#]]
