@@ -4,7 +4,7 @@ Welcome to the puntodeagua wiki!
 - [[Login]]
 - [[Inicio]]
 - [[Menu]]
-- [[#Como usuaria autorizada quiero acceder al listado de contadores/puntos de agua para ver los que hay creados]]
+- [[Menu#Como usuaria autorizada quiero acceder al listado de contadores/puntos de agua para ver los que hay creados|Texto]]
  - [[Contadores]]
  - [[Libros]]
  - [[Plantillas]]
