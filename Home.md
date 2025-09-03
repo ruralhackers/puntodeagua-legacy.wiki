@@ -5,6 +5,8 @@ Welcome to the puntodeagua wiki!
   - [[Login#Yo como persona que quiere/puede ser elegible de acceder al sistema quiero saber como puedo obtener mi usuario]]
   - [[Login#]]
   - [[Login#]]
+  - [[Login#]]
+  - [[Login#]]
 - [[Inicio]]
 - [[Menu]]
   - [[Contadores]]
