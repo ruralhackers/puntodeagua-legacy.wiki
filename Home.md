@@ -4,3 +4,7 @@ Welcome to the puntodeagua wiki!
 - [[Login]]
 - [[Inicio]]
 - [[Menu]]
+- [[Contadores]]
+- [[Libros]]
+- [[Plantillas]]
+- [[Recordatorios]]
