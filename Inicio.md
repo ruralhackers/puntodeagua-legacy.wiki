@@ -35,11 +35,23 @@ NOTA: Considerar si se dispondrá de un CRUD de gestión de los recordatorios y 
 ## ACEPTACIÓN
 - Si el resultado es exitoso 
 - Si el resultado es fallido
-- Si el resultado es un error
+- Si el resultado es un error del sistema se debe controlar y mostrar un mensaje de error personalizado.
 
-# YCUQ 
+# Yo como persona autorizada quiero registrar una Incidencia/Analítica/Mantenimiento/Limpieza desde el recordatorio del calendario.
 ## DESCRIPCIÓN
+Al pulsar el recordatorio del calendario me llevará a la pantalla de registro de la plantilla asociada a esa actividad para rellenar los datos.
+
 ## ACEPTACIÓN
-- Si el resultado es exitoso 
-- Si el resultado es fallido
-- Si el resultado es un error
+- Si el resultado es exitoso (ej. se han registrado los datos correctamente) me devolverá a la pantalla de inicio y el recordatorio desaparecerá
+- Si el resultado es fallido (ej. no. se han registrado los datos correctamente) me mantendrá en la pantalla de la plantilla de registro y aparecerá un mensaje indicando "No ha sido posible guardar la información, por favor inténtalo de nuevo o contacta con Agus o Nacho :P". La información se debe mantener en los campos para que se pueda intentar guardar los cambios de nuevo.
+- Si el resultado es un error del sistema se debe controlar y mostrar un mensaje de error personalizado.
+
+# Yo como persona autorizada quiero registrar una Lectura de contador desde el recordatorio del calendario.
+## DESCRIPCIÓN
+El componente en el caso de las lecturas de contador es diferente e indica el numero de contadores que hay que leer y va actualizando cuantos se han leído tipo 25/110. 
+
+## ACEPTACIÓN
+- Al pulsar el recordatorio del calendario me llevará a la pantalla de registro de la plantilla asociada a esa actividad para rellenar los datos y si guardar la información tiene éxito, siempre que queden contadores por registrar, me dará la opción de registrar otra lectura y también la opción de volver al inicio sin continuar las lectura (ej. hoy leo 40 y mañana 60). Si además se han completado todos los elementos, el recordatorio desaparecerá.
+- Si el resultado es fallido (ej. no. se han registrado los datos correctamente) me mantendrá en la pantalla de la plantilla de registro y aparecerá un mensaje indicando "No ha sido posible guardar la información, por favor inténtalo de nuevo o contacta con Agus o Nacho :P". La información se debe mantener en los campos para que se pueda intentar guardar los cambios de nuevo.
+- Si el resultado es un error del sistema se debe controlar y mostrar un mensaje de error personalizado.
+
