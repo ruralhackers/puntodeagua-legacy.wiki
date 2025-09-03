@@ -12,6 +12,9 @@ Ej. lectura de un contador que implica introducir información de la persona, fe
 > * Lectura de contador
 > * Mantenimiento
 > * Limpieza
+
+NOTA: No se ha deterinado si dentro de cada tipología es necesario contar con más de una plantilla.
+
 ## ACEPTACIÓN
 - Si el resultado es exitoso (autorizada) debe mostrar el "botón" que permita iniciar el flujo de selección del tipo de registro.
 - Si el resultado es fallido (no autorizada) no se mostrará el "botón" NUEVO REGISTRO.
